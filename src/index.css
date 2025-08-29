@@ -1,0 +1,83 @@
+body {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  min-height: 100vh;
+}
+
+.navbar {
+  background-color: #fdf6ed !important; /* soft beige */
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Logo */
+
+.navbar-brand:hover {
+  color: #b42703 !important;
+}
+
+/* Nav links (right side) */
+.navbar-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #fff !important; /* white text for visibility */
+}
+
+.nav-link:hover {
+  color: #b42703 !important; /* golden hover */
+}
+
+/* Favorites badge */
+.nav-link .badge {
+  font-size: 0.7rem;
+  padding: 0.35em 0.55em;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom recipe card */
+.recipe-card {
+  width: 18rem;
+  border-radius: 16px; /* smooth corners */
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Recipe image */
+.recipe-card img {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+/* Smooth scroll for the whole app */
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.custom-alert {
+  background-color: #ffe0b2; /* light orange */
+  color: #d84315;          /* deep orange text */
+  border: 1px solid #ff9800;
+}
